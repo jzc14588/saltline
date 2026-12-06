@@ -1,5 +1,7 @@
 # Saltline 前端源码包
 
+**在线游玩**：https://jzc14588.github.io/saltline/
+
 - **来源页面**：`https://saltline.games/play/index.html`
 - **页面标题**：Play Saltline Online | Free 3D Browser FPS
 - **玩法**：3D 浏览器 FPS，切断三个上行中继（uplink relay）后从 Berth 4 码头登船撤离。
